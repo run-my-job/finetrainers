@@ -11,7 +11,7 @@ concurrency:
 
 jobs:
   check_code_quality:
-    runs-on: ubuntu-22.04
+    runs-on: puzl-ubuntu-22.04
     steps:
       - uses: actions/checkout@v3
       - name: Set up Python
